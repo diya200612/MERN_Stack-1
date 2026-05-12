@@ -6,28 +6,28 @@ const Home = () => {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-[80vh] text-center px-4">
-      <h1 className="text-4xl font-bold text-gray-800 mb-4">Welcome to MyApp</h1>
-      <p className="text-gray-500 mb-8 max-w-md">
-        A MERN stack application with authentication ready to go.
+      <h1 className="text-5xl font-extrabold text-indigo-900 mb-4">Master Your Studies</h1>
+      <p className="text-gray-600 mb-8 max-w-lg text-lg">
+        Organize your study sessions, track your tasks, and achieve your academic goals with our smart Study Planner.
       </p>
       {user ? (
         <Link
           to="/dashboard"
-          className="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700"
+          className="bg-indigo-600 text-white px-8 py-3 rounded-md font-medium hover:bg-indigo-700 transition-colors shadow-sm"
         >
-          Go to Dashboard
+          Go to your Planner
         </Link>
       ) : (
         <div className="flex gap-4">
           <Link
             to="/register"
-            className="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700"
+            className="bg-indigo-600 text-white px-8 py-3 rounded-md font-medium hover:bg-indigo-700 transition-colors shadow-sm"
           >
-            Get Started
+            Start Planning
           </Link>
           <Link
             to="/login"
-            className="border border-gray-300 text-gray-700 px-6 py-2 rounded hover:bg-gray-50"
+            className="bg-white border border-indigo-200 text-indigo-700 px-8 py-3 rounded-md font-medium hover:bg-indigo-50 transition-colors shadow-sm"
           >
             Login
           </Link>

@@ -1,4 +1,5 @@
 import { useAuth } from '../context/AuthContext'
+import StudyPlanner from '../components/StudyPlanner'
 
 const Dashboard = () => {
   const { user } = useAuth()
@@ -15,7 +16,10 @@ const Dashboard = () => {
           <p><span className="font-medium">Role:</span> {user?.role}</p>
         </div>
       </div>
-      {/* 👇 Your friends add their feature UI below this line */}
+      
+      <div className="mt-8">
+        <StudyPlanner />
+      </div>
     </div>
   )
 }
