@@ -6,30 +6,38 @@ const Home = () => {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-[80vh] text-center px-4">
-      <h1 className="text-4xl font-bold text-gray-800 mb-4">Welcome to MyApp</h1>
-      <p className="text-gray-500 mb-8 max-w-md">
-        A MERN stack application with authentication ready to go.
+      <h1 className="text-5xl font-extrabold text-blue-900 mb-4">Welcome to Our Community</h1>
+      <p className="text-gray-600 mb-8 max-w-lg text-lg">
+        Join the conversation! Read the latest stories from our community members, share your own thoughts, and connect with people just like you.
       </p>
       {user ? (
-        <Link
-          to="/dashboard"
-          className="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700"
-        >
-          Go to Dashboard
-        </Link>
-      ) : (
         <div className="flex gap-4">
           <Link
-            to="/register"
-            className="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700"
+            to="/blog"
+            className="bg-blue-600 text-white px-8 py-3 rounded-md font-medium hover:bg-blue-700 transition-colors shadow-sm"
           >
-            Get Started
+            Read the Blog
           </Link>
           <Link
-            to="/login"
-            className="border border-gray-300 text-gray-700 px-6 py-2 rounded hover:bg-gray-50"
+            to="/dashboard"
+            className="bg-white border border-blue-200 text-blue-700 px-8 py-3 rounded-md font-medium hover:bg-blue-50 transition-colors shadow-sm"
           >
-            Login
+            My Dashboard
+          </Link>
+        </div>
+      ) : (
+        <div className="flex flex-col sm:flex-row gap-4">
+          <Link
+            to="/blog"
+            className="bg-blue-600 text-white px-8 py-3 rounded-md font-medium hover:bg-blue-700 transition-colors shadow-sm"
+          >
+            Read the Blog
+          </Link>
+          <Link
+            to="/register"
+            className="bg-white border border-blue-200 text-blue-700 px-8 py-3 rounded-md font-medium hover:bg-blue-50 transition-colors shadow-sm"
+          >
+            Join the Community
           </Link>
         </div>
       )}

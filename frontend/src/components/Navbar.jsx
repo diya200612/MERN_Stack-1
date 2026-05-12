@@ -13,14 +13,29 @@ const Navbar = () => {
   return (
     <nav className="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between">
       <Link to="/" className="text-xl font-bold text-blue-600">
-        MyApp
+        MyBlog
       </Link>
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-6">
+        <Link to="/about" className="text-sm font-medium text-gray-700 hover:text-blue-600">
+          About
+        </Link>
+        <Link to="/contact" className="text-sm font-medium text-gray-700 hover:text-blue-600">
+          Contact
+        </Link>
+        <Link to="/blog" className="text-sm font-medium text-gray-700 hover:text-blue-600">
+          Blog
+        </Link>
+        
+        <div className="h-4 w-px bg-gray-300 mx-1"></div> {/* Divider */}
+
         {user ? (
           <>
-            <span className="text-sm text-gray-600">Hi, {user.name}</span>
+            <span className="text-sm text-gray-600 hidden sm:inline">Hi, {user.name}</span>
             <Link to="/dashboard" className="text-sm text-gray-700 hover:text-blue-600">
               Dashboard
+            </Link>
+            <Link to="/kanban" className="text-sm text-gray-700 hover:text-blue-600">
+              Kanban
             </Link>
             <button
               onClick={handleLogout}

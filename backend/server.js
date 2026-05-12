@@ -7,6 +7,8 @@ import dotenv from 'dotenv'
 import { connectDB } from './src/config/db.js'
 import authRoutes from './src/routes/authRoutes.js'
 import userRoutes from './src/routes/userRoutes.js'
+import postRoutes from './src/routes/postRoutes.js'
+import ticketRoutes from './src/routes/ticketRoutes.js'
 import { errorHandler, notFound } from './src/middleware/errorHandler.js'
 
 dotenv.config()
@@ -31,6 +33,8 @@ app.use(cookieParser())
 // Routes
 app.use('/api/auth', authRoutes)
 app.use('/api/users', userRoutes)
+app.use('/api/posts', postRoutes)
+app.use('/api/tickets', ticketRoutes)
 
 // ✅ Health check — open http://localhost:5000/api/health to test
 app.get('/api/health', (req, res) => {
